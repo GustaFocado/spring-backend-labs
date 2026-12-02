@@ -6,10 +6,10 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table (name = "products")
+@Table(name = "products")
 public class Product {
 
-    @Id 
+    @Id
     @Column
     private String id;
     @Column
